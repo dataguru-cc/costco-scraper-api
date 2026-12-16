@@ -68,30 +68,42 @@ Values are type placeholders from the API's published schema, not real data.
 
 ```json
 {
-  "item_number": "string",
-  "sku": "string",
-  "title": "string",
-  "brand": "string",
-  "url": "https://example.com/...",
-  "description": "string",
+  "item_number": "100334841",
+  "sku": "692731",
+  "title": "Kirkland Signature, Organic Extra Virgin Olive Oil, 2 L",
+  "brand": "Kirkland Signature",
+  "url": "https://www.costco.com/p/-/kirkland-signature-organic-extra-virgin-olive-oil-2-l/100334841",
+  "description": "Kirkland Signature, Organic Extra Virgin Olive Oil, 2 L, Organic Extra Virgin Olive Oil, 2 Liter Plastic Bottle, Cold Extracted, USDA Organic, Kosher",
   "features": [
-    "string"
+    "Organic Extra Virgin Olive Oil",
+    "2 Liter Plastic Bottle",
+    "Cold Extracted",
+    "USDA Organic",
+    "Kosher"
   ],
   "price": {
-    "current_price": 0.0,
+    "current_price": 20.99,
     "currency": "USD"
   },
   "rating": {
-    "average_rating": 0.0,
-    "review_count": 0
+    "average_rating": 4.8,
+    "review_count": 6594
   },
   "images": [
-    "string"
+    "https://gdx-assets.costco.com/adobe/assets/urn:aaid:aem:9f0f1e02-e539-4c65-a62d-2920d7279919/as/100334841-847__1.avif",
+    "https://gdx-assets.costco.com/adobe/assets/urn:aaid:aem:06b96ec0-557c-4c8f-8d41-c68eba1cb5a3/as/100334841-847__2.avif"
   ],
   "categories": [
-    "string"
+    "Grocery & Household Essentials",
+    "Pantry & Dry Goods",
+    "Vinegar & Cooking Oil"
   ],
-  "specifications": {},
+  "specifications": {
+    "Brand": "Kirkland Signature",
+    "Dietary Features": "Organic",
+    "Container Size": "2 L",
+    "Quantity": "1 Bottle(s)"
+  },
   "_metadata": {
     "request_id": "3f6c1a2e-8b4d-4c1e-9a7f-2d5e6b7c8d9e",
     "execution_time_ms": 842,
