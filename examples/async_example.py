@@ -1,7 +1,7 @@
 """Costco scraper API: asyncio + httpx example.
 
 Runs DataGuru's Costco APIs and prints the JSON they return:
-  - Costco Product Details: $0.0032 per successful request ($3.20 per 1,000)
+  - Costco Product Details: $0.0031 per successful request ($3.10 per 1,000)
 
 Setup:
     pip install -r requirements.txt

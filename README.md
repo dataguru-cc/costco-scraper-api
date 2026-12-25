@@ -2,13 +2,13 @@
 
 Scrape Costco with a JSON API. This repo has working Python examples for DataGuru's Costco scraper API: Costco Product Details.
 
-[DataGuru](https://dataguru.cc) runs the scraping, proxies, retries and parsing, and returns clean JSON. You pay only for successful requests, from $0.0032 per request, out of a prepaid balance: no subscription. New accounts get $1.00 of free credit.
+[DataGuru](https://dataguru.cc) runs the scraping, proxies, retries and parsing, and returns clean JSON. You pay only for successful requests, from $0.0031 per request, out of a prepaid balance: no subscription. New accounts get $1.00 of free credit.
 
 ## Costco APIs
 
 | API | What it returns | Price | Page |
 | --- | --- | --- | --- |
-| [Costco Product Details](#costco-product-details) | Get product details from a Costco.com product URL, including price, ratings, features, specifications and images. | $0.0032 | [https://dataguru.cc/apis/costco-product-details/](https://dataguru.cc/apis/costco-product-details/) |
+| [Costco Product Details](#costco-product-details) | Get product details from a Costco.com product URL, including price, ratings, features, specifications and images. | $0.0031 | [https://dataguru.cc/apis/costco-product-details/](https://dataguru.cc/apis/costco-product-details/) |
 
 ## Quick start
 
@@ -43,7 +43,7 @@ All requests use the header `Authorization: Api-Key YOUR_API_KEY`. Errors return
 Get product details from a Costco.com product URL, including price, ratings, features, specifications and images.
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/costco/products/details`
-- Price: $0.0032 per successful request ($3.20 per 1,000)
+- Price: $0.0031 per successful request ($3.10 per 1,000)
 - Rate limit: 60 requests/minute
 - Page and live playground: https://dataguru.cc/apis/costco-product-details/
 - Documentation: https://dataguru.cc/documentation/costco-product-details/
