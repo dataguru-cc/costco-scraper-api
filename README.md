@@ -44,7 +44,7 @@ Get product details from a Costco.com product URL, including price, ratings, fea
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/costco/products/details`
 - Price: $0.0031 per successful request ($3.10 per 1,000)
-- Rate limit: 60 requests/minute
+- Rate limit: 100 requests/minute
 - Page and live playground: https://dataguru.cc/apis/costco-product-details/
 - Documentation: https://dataguru.cc/documentation/costco-product-details/
 
